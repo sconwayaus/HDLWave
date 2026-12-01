@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.13
+
+- Use one Edit HDLWave command for opening and focusing diagram editors.
+- Show the source file and line in the diagram editor title.
+
 ## 0.1.12
 
 - Add the amber timing waveform icon to the extension and Marketplace listing.

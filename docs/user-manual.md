@@ -42,7 +42,7 @@ Insert uses line comments for programming languages. Existing starred comments r
 
 In any supported file (listed above), right-click and choose **Documentation... → Insert HDLWave**. A 20-column example appears with a clock, write-enable pulse, data bus and annotation. Blank lines are replaced in place; otherwise the diagram is inserted above the current line. Source indentation and line endings are preserved.
 
-Click **Edit HDLWave** above an existing begin marker, or choose **Documentation... → Edit HDLWave**. You can also run **HDLWave: Open Timing Diagram**, or press Ctrl+Alt+W (Cmd+Alt+W on macOS). Outside a block, a picker selects among multiple diagrams. Enable `editor.codeLens` if the links above markers are hidden.
+Click **Edit HDLWave** above an existing begin marker. You can also run **HDLWave: Edit HDLWave**, or press Ctrl+Alt+W (Cmd+Alt+W on macOS). Outside a block, a picker selects among multiple diagrams. Enable `editor.codeLens` if the links above markers are hidden.
 
 ```systemverilog
 // @hdlwave-begin
