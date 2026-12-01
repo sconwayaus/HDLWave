@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.14
+
+- Show an animated editing demo in the extension README and Marketplace overview.
+
 ## 0.1.13
 
 - Use one Edit HDLWave command for opening and focusing diagram editors.
