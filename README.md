@@ -16,8 +16,11 @@ Create signals, clocks, buses and annotations; undo and redo edits; export SVG o
 
 Read the [user manual](docs/user-manual.md) and try the [examples](examples/example.sv).
 
-## Licence
-
-The compiled extension and accompanying public documentation are distributed under the [End User License Agreement](LICENCE). Personal and commercial development use is permitted subject to its terms. Source code is proprietary and is not distributed.
+## Support and licence
 
 Report problems through [GitHub Issues](https://github.com/sconwayaus/HDLWave/issues).
+Include your VS Code version, operating system, and steps to reproduce the problem.
+
+The public extension is free to use for personal and commercial development under
+the [EULA](https://github.com/sconwayaus/HDLWave/blob/main/LICENSE.md).
+Third-party dependencies retain their own licences.
