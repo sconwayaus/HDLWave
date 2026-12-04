@@ -2,7 +2,7 @@
 
 Create and edit Unicode timing diagrams embedded in source comments, with a graphical editor beside your code.
 
-![HDLWave demo showing clock generation, signal editing, and annotations beside the Unicode source](docs/images/hdlwave-demo.gif)
+![HDLWave demo showing clock generation, signal editing, and annotations beside the Unicode source](https://raw.githubusercontent.com/sconwayaus/HDLWave/main/docs/images/hdlwave-demo.gif)
 
 For desktop Visual Studio Code **1.85.0 or newer**. Supports SystemVerilog, Verilog, VHDL, C, C++, Java, JavaScript, TypeScript, Python, Tcl, Markdown and plain text.
 

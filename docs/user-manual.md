@@ -42,6 +42,8 @@ Insert uses line comments for programming languages. Existing starred comments r
 
 In any supported file (listed above), right-click and choose **Documentation... → Insert HDLWave**. A 20-column example appears with a clock, write-enable pulse, data bus and annotation. Blank lines are replaced in place; otherwise the diagram is inserted above the current line. Source indentation and line endings are preserved.
 
+To insert the example as a snippet, type `hdlwave` on its own line and select the **hdlwave** suggestion, or run **Insert Snippet** and choose **Insert HDLWave**. VS Code selects the snippet by the current language mode. If a file opens in a different mode, select the matching language in the status bar or use the right-click command.
+
 Click **Edit HDLWave** above an existing begin marker. You can also run **HDLWave: Edit HDLWave**, or press Ctrl+Alt+W (Cmd+Alt+W on macOS). Outside a block, a picker selects among multiple diagrams. Enable `editor.codeLens` if the links above markers are hidden.
 
 ```systemverilog
